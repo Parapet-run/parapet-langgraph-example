@@ -1,4 +1,4 @@
-parapetai-agent
+parapetai-agent>=0.2.0
 langgraph
 langchain-openai
 # For real Claude:
