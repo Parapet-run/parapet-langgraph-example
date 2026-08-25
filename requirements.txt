@@ -1,0 +1,5 @@
+parapetai-agent
+langgraph
+langchain-openai
+# For real Claude:
+langchain-anthropic
